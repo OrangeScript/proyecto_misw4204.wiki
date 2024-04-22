@@ -5,4 +5,7 @@
 * [Colección tarea de video Postman](https://github.com/OrangeScript/proyecto_misw4204/blob/main/docs/Tarea%20de%20video.postman_collection.json)
 * [Sustentación](https://youtu.be/1CZguKtzw8A)
 
-### E2 - Sistema Conversión Cloud - Despliegue Básico en la Nube Pública
+### E2 - Despliegue básico en la nube
+* [Documento arquitectura](https://github.com/OrangeScript/proyecto_misw4204/blob/3af90ec36f430924b3d64e1de81e46a9ba899911/docs/E2-Documento%20arquitectura.pdf)
+* [Análisis de capacidad]()
+* [Sustentación]()

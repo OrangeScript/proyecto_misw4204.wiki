@@ -4,3 +4,5 @@
 * [Colección autenticación Postman](https://github.com/OrangeScript/proyecto_misw4204/blob/main/docs/Autenticaci%C3%B3n.postman_collection.json)
 * [Colección tarea de video Postman](https://github.com/OrangeScript/proyecto_misw4204/blob/main/docs/Tarea%20de%20video.postman_collection.json)
 * [Sustentación](https://youtu.be/1CZguKtzw8A)
+
+### E2 - Sistema Conversión Cloud - Despliegue Básico en la Nube Pública

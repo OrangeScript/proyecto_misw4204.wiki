@@ -4,7 +4,7 @@
 * [Colección autenticación Postman](https://github.com/OrangeScript/proyecto_misw4204/blob/main/docs/Autenticaci%C3%B3n.postman_collection.json)
 * [Colección tarea de video Postman](https://github.com/OrangeScript/proyecto_misw4204/blob/main/docs/Tarea%20de%20video.postman_collection.json)
 * [Sustentación](https://youtu.be/1CZguKtzw8A)
-* [PAnálisis capacidad](https://github.com/OrangeScript/proyecto_misw4204/blob/main/docs/E2-An%C3%A1lisis%20de%20capacidad.pdf)
+* [Análisis capacidad](https://github.com/OrangeScript/proyecto_misw4204/blob/main/docs/E2-An%C3%A1lisis%20de%20capacidad.pdf)
 
 ### E2 - Despliegue básico en la nube
 * [Documento arquitectura](https://github.com/OrangeScript/proyecto_misw4204/blob/3af90ec36f430924b3d64e1de81e46a9ba899911/docs/E2-Documento%20arquitectura.pdf)

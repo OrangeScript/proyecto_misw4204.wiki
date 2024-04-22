@@ -8,5 +8,5 @@
 
 ### E2 - Despliegue básico en la nube
 * [Documento arquitectura](https://github.com/OrangeScript/proyecto_misw4204/blob/3af90ec36f430924b3d64e1de81e46a9ba899911/docs/E2-Documento%20arquitectura.pdf)
-* [Análisis de capacidad]()
+* [Análisis de capacidad](https://github.com/OrangeScript/proyecto_misw4204/blob/0f57b02aed49b8067770c13c2bcf1e4428b61318/docs/E2-An%C3%A1lisis%20de%20capacidad.pdf)
 * [Sustentación](https://youtu.be/W9T4XQJY-Nw)

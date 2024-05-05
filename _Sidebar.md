@@ -15,5 +15,4 @@
 ## E3 - Autoescalamiento y balanceadores de carga
 * [Documento arquitectura](https://github.com/OrangeScript/proyecto_misw4204/blob/f57a414d29b713bdacbba4c6d57fe7d4dda0a3db/docs/E3-Documento%20arquitectura.pdf)
 * [Análisis de capacidad](https://github.com/OrangeScript/proyecto_misw4204/blob/main/docs/E3-An%C3%A1lisis%20de%20capacidad.pdf)
-* [Guía de Ejecución de la Aplicación: Documentación e instrucciones]()
 * [Sustentación](https://youtu.be/vPXvKGD6gyE)

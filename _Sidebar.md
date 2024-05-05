@@ -11,3 +11,9 @@
 * [Análisis de capacidad](https://github.com/OrangeScript/proyecto_misw4204/blob/0f57b02aed49b8067770c13c2bcf1e4428b61318/docs/E2-An%C3%A1lisis%20de%20capacidad.pdf)
 * [Guía de Ejecución de la Aplicación: Documentación e instrucciones](https://github.com/OrangeScript/proyecto_misw4204/blob/main/docs/E2-Documentacio%CC%81n%20e%20instrucciones.pdf)
 * [Sustentación](https://youtu.be/W9T4XQJY-Nw)
+
+## E3 - Autoescalamiento y balanceadores de carga
+* [Documento arquitectura]()
+* [Análisis de capacidad](https://github.com/OrangeScript/proyecto_misw4204/blob/main/docs/E3-An%C3%A1lisis%20de%20capacidad.pdf)
+* [Guía de Ejecución de la Aplicación: Documentación e instrucciones]()
+* [Sustentación]()

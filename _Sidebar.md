@@ -18,3 +18,4 @@
 * [Sustentación](https://youtu.be/vPXvKGD6gyE)
 
 ## E4 - PubSub y escalamiento de capa worker
+* [Sustentación](https://youtu.be/70YJSwb_9UA)

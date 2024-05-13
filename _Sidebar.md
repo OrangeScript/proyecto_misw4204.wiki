@@ -19,3 +19,4 @@
 
 ## E4 - PubSub y escalamiento de capa worker
 * [Sustentación](https://youtu.be/70YJSwb_9UA)
+* [Análisis de capacidad](https://github.com/OrangeScript/proyecto_misw4204/blob/main/docs/E4-An%C3%A1lisis%20de%20capacidad.pdf)

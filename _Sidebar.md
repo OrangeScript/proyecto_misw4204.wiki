@@ -21,3 +21,6 @@
 * [Sustentación](https://youtu.be/70YJSwb_9UA)
 * [Análisis de capacidad](https://github.com/OrangeScript/proyecto_misw4204/blob/main/docs/E4-An%C3%A1lisis%20de%20capacidad.pdf)
 * [Arquitectura](https://github.com/OrangeScript/proyecto_misw4204/blob/71a59c3095c9fecc9938f9cb7628819942c5e229/docs/E4%20-%20Documento%20arquitectura.pdf)
+
+## E5 - Cloud Run
+* [Arquitectura](https://github.com/OrangeScript/proyecto_misw4204/blob/6728a1382ccd4c3f82e6b039a9a3d643f2d74d17/docs/E5-Documento%20arquitectura.pdf)

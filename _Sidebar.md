@@ -24,3 +24,5 @@
 
 ## E5 - Cloud Run
 * [Arquitectura](https://github.com/OrangeScript/proyecto_misw4204/blob/6728a1382ccd4c3f82e6b039a9a3d643f2d74d17/docs/E5-Documento%20arquitectura.pdf)
+* [Sustentación](https://youtu.be/2Jkj4MXMYHo)
+* [Análisis de capacidad](https://github.com/OrangeScript/proyecto_misw4204/blob/bdd5b2cf87dd3b383e20aeea12f2e9cda505c681/docs/E5%20-%20Analisis%20de%20capacidad.pdf)
